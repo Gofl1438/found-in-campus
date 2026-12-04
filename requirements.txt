@@ -2,3 +2,4 @@ sentence-transformers
 pillow
 numpy
 streamlit
+requests

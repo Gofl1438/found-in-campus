@@ -5,3 +5,5 @@ cache/*.npy
 .idea/
 .vscode/
 data/
+models/
+.pytest_cache/

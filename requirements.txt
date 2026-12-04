@@ -1,0 +1,10 @@
+# Версии, на которых проект проверен (Python 3.14, macOS, CPU)
+sentence-transformers==6.3.0
+transformers==5.26.0
+torch==2.15.0
+pillow==13.0.0
+numpy==2.5.5
+streamlit==1.68.0
+requests==2.34.2
+# Тесты
+pytest>=8
